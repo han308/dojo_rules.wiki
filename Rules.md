@@ -1,1 +1,2 @@
-Here we'll provide some recommended rules for your new dojo
+All members should read the rule
+Go to [dojo](https://github.com/deadlyvipers)
